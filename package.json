@@ -1,0 +1,1 @@
+{"name":"persian-font-probe","version":"0.1.0","private":true,"type":"module","engines":{"node":">=22.18"},"scripts":{"test":"node probe.ts"},"devDependencies":{"playwright":"1.57.0"}}

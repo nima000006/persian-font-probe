@@ -1,0 +1,11 @@
+
+> persian-font-probe@0.1.0 test
+> node probe.ts
+
+present letters Liberation Sans [1 glyphs, system]; Vazirmatn [13 glyphs, bundled]
+present digits Vazirmatn [10 glyphs, bundled]
+present sku Liberation Sans [7 glyphs, system]
+missing letters Liberation Sans [2 glyphs, system]; Noto Sans Arabic [13 glyphs, system]
+missing digits Noto Sans Arabic [10 glyphs, system]
+missing sku Liberation Sans [7 glyphs, system]
+PASS: 6 font assertions; 320px layout; zero HTTP(S) requests; Chromium 158.0.8127.0
